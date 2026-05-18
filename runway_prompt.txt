@@ -1,0 +1,18 @@
+Meet Musha, a plush gray-and-white house cat with huge expressive eyes, in a cinematic day-in-the-life sequence.
+
+Style: warm, dreamy, whimsical realism, soft natural lighting, shallow depth of field, gentle handheld camera, 4K, 24fps.
+
+Scene flow:
+1) Golden morning light fills a cozy Moscow apartment. Musha sits on a windowsill, tail curled, watching the city streets below.
+2) Cut to close-up of her big eyes reflecting moving cars, tram lights, and drifting clouds.
+3) She slowly turns her head with a calm, slightly judgmental expression, as if silently evaluating humans.
+4) Around her: soft blankets, a teacup on the table, travel postcards and a small globe hinting at dreams of travel.
+5) Brief dreamy inserts: Musha imagining distant places—sunny seaside promenade (Anapa vibes), train windows, skyline at sunset—stylized as soft, hazy daydream flashes.
+6) Return to reality: she stretches, paws the window, then settles back down like the queen of her world.
+
+Mood: cozy, intelligent, playful, elegant.
+Color palette: warm neutrals, soft amber sunlight, pastel city tones.
+
+On-screen title at end: “Welcome to Musha’s world 🐾✨”
+
+Negative prompt: low-res, noisy image, deformed cat anatomy, extra limbs, harsh oversaturation, flicker, jitter, text artifacts, watermark, logo.
